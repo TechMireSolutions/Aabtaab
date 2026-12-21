@@ -40,7 +40,7 @@ export default async function DonatePage() {
         maxWidth="lg"
         above={
           <p
-            className="font-arabic mb-3 text-xl-plus leading-none text-brand-700 sm:text-2xl"
+            className="font-arabic mb-3 text-xl-plus leading-none text-brand-700 dark:text-brand-400 sm:text-2xl"
             lang="ar"
             dir="rtl"
           >
@@ -69,11 +69,7 @@ export default async function DonatePage() {
                 key={title}
                 className="card-surface card-hover-lift p-4 sm:p-5"
               >
-                <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl border border-brand-100 bg-brand-50">
-                  <span className="text-base-plus font-bold leading-none text-brand-700">
-                    {i + 1}
-                  </span>
-                </div>
+                <div className="badge-trust mb-3 leading-none">{i + 1}</div>
                 <h3 className="mb-1 text-sm-plus font-semibold text-slate-900 dark:text-white">
                   {title}
                 </h3>

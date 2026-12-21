@@ -132,7 +132,7 @@ export default function HeroSection({
                 key={i}
                 className={
                   i === titleLines.length - 1
-                    ? "block text-brand-700"
+                    ? "block text-brand-700 dark:text-brand-400"
                     : "block text-slate-900 dark:text-white"
                 }
               >

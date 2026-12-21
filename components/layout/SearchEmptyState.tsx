@@ -19,7 +19,7 @@ export default function SearchEmptyState({
   return (
     <div className={`text-center ${className}`}>
       <div className="badge-notice mb-4">
-        <Info size={14} className="text-gold-600 shrink-0" aria-hidden="true" />
+        <Info size={14} className="text-gold-600 dark:text-gold-400 shrink-0" aria-hidden="true" />
         <span>
           &ldquo;{term}&rdquo; is not available yet
         </span>

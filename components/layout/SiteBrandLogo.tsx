@@ -24,11 +24,11 @@ const FRAME: Record<SiteBrandLogoVariant, string> = {
 
 const FALLBACK: Record<SiteBrandLogoVariant, string> = {
   header:
-    "flex h-full w-full select-none items-center justify-center bg-linear-to-br from-brand-100 to-brand-50 text-lg font-bold text-brand-700",
+    "flex h-full w-full select-none items-center justify-center bg-linear-to-br from-brand-100 to-brand-50 text-lg font-bold text-brand-700 dark:from-brand-900 dark:to-slate-900 dark:text-brand-400",
   footer:
     "flex h-full w-full select-none items-center justify-center bg-slate-900 text-lg font-bold text-brand-400",
   mobile:
-    "flex h-full w-full select-none items-center justify-center bg-linear-to-br from-brand-100 to-brand-50 text-lg font-bold text-brand-700",
+    "flex h-full w-full select-none items-center justify-center bg-linear-to-br from-brand-100 to-brand-50 text-lg font-bold text-brand-700 dark:from-brand-900 dark:to-slate-900 dark:text-brand-400",
 };
 
 const LABEL: Record<SiteBrandLogoVariant, string> = {

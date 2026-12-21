@@ -35,7 +35,7 @@ export default function DarUlQuranVerses({
 
   if (error) {
     return (
-      <div className="rounded-2xl border border-red-100 bg-red-50/50 p-5 text-center text-red-700">
+      <div className="rounded-2xl border border-red-100 dark:border-red-900/50 bg-red-50/50 dark:bg-red-950/30 p-5 text-center text-red-700 dark:text-red-400">
         <AlertCircle className="mx-auto mb-2" />
         <p>{error}</p>
       </div>
@@ -53,7 +53,7 @@ export default function DarUlQuranVerses({
           >
             بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
           </p>
-          <p className="text-xs-plus uppercase tracking-widest text-gold-600 mt-2 font-semibold">
+          <p className="text-xs-plus uppercase tracking-widest text-gold-600 dark:text-gold-400 mt-2 font-semibold">
             In the Name of Allah, the Beneficent, the Merciful
           </p>
         </div>

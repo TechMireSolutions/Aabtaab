@@ -22,9 +22,9 @@ export default function SiteContactFooter({ site }: SiteContactFooterProps) {
           <li key={item.kind}>
             <a
               href={item.href}
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-sm transition-colors hover:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-sm transition-colors hover:text-brand-700 dark:hover:text-brand-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
             >
-              <Icon size={12} className="text-slate-600" aria-hidden="true" />
+              <Icon size={12} className="text-slate-600 dark:text-slate-400" aria-hidden="true" />
               <span>{item.value}</span>
             </a>
           </li>

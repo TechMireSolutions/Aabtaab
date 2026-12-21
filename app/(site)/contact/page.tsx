@@ -74,7 +74,7 @@ export default async function ContactPage() {
       <div className="section-muted">
         <div className="container-wide">
           {page?.body && (
-            <div className="prose prose-sm mb-8 max-w-copy text-gray-700">
+            <div className="prose prose-sm mb-8 max-w-copy text-gray-700 dark:text-slate-300">
               <ProseSection value={page.body} variant="article" />
             </div>
           )}
@@ -83,10 +83,10 @@ export default async function ContactPage() {
             <div className="lg:col-span-2 space-y-3">
               {contactItems.map(({ Icon, label, value, href, external }) => (
                 <div key={label} className="card-contact">
-                  <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-brand-50 border border-brand-100 flex items-center justify-center shrink-0">
+                  <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-brand-50 dark:bg-brand-900/30 border border-brand-100 dark:border-brand-900/50 flex items-center justify-center shrink-0">
                     <Icon
                       size={14}
-                      className="text-brand-700"
+                      className="text-brand-700 dark:text-brand-400"
                       strokeWidth={1.75}
                     />
                   </div>
@@ -96,13 +96,13 @@ export default async function ContactPage() {
                       <a
                         href={href}
                         {...(external ? EXTERNAL_LINK_PROPS : {})}
-                        className="text-sm-plus text-slate-700 transition-colors break-all hover:text-brand-700"
+                        className="text-sm-plus text-slate-700 dark:text-slate-300 transition-colors break-all hover:text-brand-700 dark:hover:text-brand-400"
                       >
                         {value}
                         {external ? <OpensInNewTab /> : null}
                       </a>
                     ) : (
-                      <p className="text-sm-plus text-slate-700 whitespace-pre-line">
+                      <p className="text-sm-plus text-slate-700 dark:text-slate-300 whitespace-pre-line">
                         {value}
                       </p>
                     )}

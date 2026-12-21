@@ -22,7 +22,7 @@ export default function CoursePricingSection({
           {tables.map((pricingTable, tableIndex) => (
             <div key={tableIndex}>
               {pricingTable.label && (
-                <h3 className="mb-4 flex items-center gap-2 text-sm-plus font-bold text-slate-700">
+                <h3 className="mb-4 flex items-center gap-2 text-sm-plus font-bold text-slate-700 dark:text-slate-300">
                   <span className="eyebrow-line" />
                   {pricingTable.label}
                 </h3>
@@ -67,7 +67,7 @@ export default function CoursePricingSection({
                           <td className="px-5 py-3.5 text-gray-600 dark:text-slate-300">
                             {row.feePerClass}
                           </td>
-                          <td className="px-5 py-3.5 font-semibold text-brand-700">
+                          <td className="px-5 py-3.5 font-semibold text-brand-700 dark:text-brand-400">
                             {row.monthlyTotal}
                           </td>
                         </tr>

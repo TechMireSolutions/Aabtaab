@@ -17,7 +17,7 @@ export default function HowItWorksSection({
     maxWidth === "lg" ? "container-narrow" : "container-content";
 
   return (
-    <section className="section-y bg-brand-50">
+    <section className="section-y bg-brand-50 dark:bg-slate-950">
       <div className={containerClass}>
         <div className="mb-12 text-center">
           <h2 className="heading-section-lg">{heading}</h2>
@@ -32,7 +32,7 @@ export default function HowItWorksSection({
                 {index + 1}
               </span>
               <div className="pt-0.5">
-                <span className="text-base-plus font-bold text-slate-900">
+                <span className="text-base-plus font-bold text-[var(--color-text-page)]">
                   {step.label}
                 </span>
                 {step.description && (

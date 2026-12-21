@@ -81,11 +81,11 @@ export default async function PostDetailPage({
 
         <h1 className="heading-page mb-4 sm:mb-5">{post.title}</h1>
 
-        <div className="text-caption mb-8 flex flex-wrap items-center gap-3 border-b border-gray-100 pb-7 sm:gap-4">
+        <div className="text-caption mb-8 flex flex-wrap items-center gap-3 border-b border-gray-100 dark:border-slate-800 pb-7 sm:gap-4">
           {post.author?.name && (
             <span className="flex items-center gap-1.5">
               <User size={13} strokeWidth={2} />
-              <span className="font-medium text-gray-600">
+              <span className="font-medium text-gray-600 dark:text-slate-300">
                 {post.author.name}
               </span>
             </span>

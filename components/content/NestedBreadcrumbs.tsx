@@ -49,7 +49,7 @@ export default function NestedBreadcrumbs({
                 aria-hidden="true"
                 className="text-gray-400"
               />
-              <span aria-current="page" className="font-medium text-slate-700">
+              <span aria-current="page" className="font-medium text-slate-700 dark:text-slate-200">
                 {currentTitle}
               </span>
             </span>

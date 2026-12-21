@@ -42,8 +42,8 @@ export default async function AboutPage() {
             <ProseSection value={page.body} variant="article" />
           ) : (
             <div className="space-y-6 sm:space-y-8">
-              <p className="text-base-plus leading-relaxed text-gray-600">
-                <strong className="text-slate-900">{intro.siteName}</strong>
+              <p className="text-base-plus leading-relaxed text-gray-600 dark:text-slate-300">
+                <strong className="text-slate-900 dark:text-white">{intro.siteName}</strong>
                 {intro.leadAfterName}
                 <em>&ldquo;{intro.luminous}&rdquo;</em>
                 {intro.leadAfterLuminous}

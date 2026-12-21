@@ -50,16 +50,16 @@ export default function WhyUsImageSection({
                   <div className="check-icon-sm">
                     <Check
                       size={13}
-                      className="text-brand-700"
+                      className="text-brand-700 dark:text-brand-400"
                       strokeWidth={2.5}
                     />
                   </div>
-                  <p className="text-base-plus leading-relaxed text-slate-700">
-                    <span className="font-semibold text-slate-900">
+                  <p className="text-base-plus leading-relaxed text-slate-700 dark:text-slate-300">
+                    <span className="font-semibold text-slate-900 dark:text-white">
                       {item.title}:
                     </span>
                     {item.description && (
-                      <span className="text-gray-600"> {item.description}</span>
+                      <span className="text-gray-600 dark:text-slate-400"> {item.description}</span>
                     )}
                   </p>
                 </li>

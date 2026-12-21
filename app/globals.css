@@ -213,7 +213,7 @@
       --color-bg-page: #0f172a;
       --color-text-page: #f8fafc;
       --color-text-muted: #cbd5e1;
-      --color-border-card: #1e293b;
+      --color-border-card: #334155;
       --color-bg-card: #1e293b;
       --color-bg-muted: #1e293b;
       --color-glass-bg: rgba(30, 41, 59, 0.45);
@@ -451,15 +451,15 @@
 
 /* ── Typography & Headers ── */
 @utility text-eyebrow {
-  @apply text-xs-plus font-bold uppercase tracking-eyebrow text-brand-700;
+  @apply text-xs-plus font-bold uppercase tracking-eyebrow text-brand-700 dark:text-brand-400;
 }
 
 @utility text-eyebrow-gold {
-  @apply text-xs-plus font-bold uppercase tracking-eyebrow text-gold-600;
+  @apply text-xs-plus font-bold uppercase tracking-eyebrow text-gold-600 dark:text-gold-400;
 }
 
 @utility eyebrow-line {
-  @apply inline-block h-px w-5 bg-brand-600;
+  @apply inline-block h-px w-5 bg-brand-600 dark:bg-brand-400;
 }
 
 @utility eyebrow-line-gold {
@@ -771,11 +771,11 @@
 }
 
 @utility text-gradient-brand {
-  @apply bg-linear-to-br from-brand-600 to-brand-500 bg-clip-text text-transparent;
+  @apply bg-linear-to-br from-brand-600 to-brand-500 dark:from-brand-400 dark:to-brand-300 bg-clip-text text-transparent;
 }
 
 @utility text-gradient-gold {
-  @apply bg-linear-to-br from-gold-600 to-gold-500 bg-clip-text text-transparent;
+  @apply bg-linear-to-br from-gold-600 to-gold-500 dark:from-gold-400 dark:to-gold-300 bg-clip-text text-transparent;
 }
 
 /* ── Scrollbars & Text Selection ── */

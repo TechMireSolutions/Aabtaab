@@ -30,7 +30,7 @@ export default function ContentCard({
     <div
       className={`card-interactive group relative flex h-full w-full flex-col overflow-hidden ${
         active
-          ? "border-brand-200/80 shadow-card-active"
+          ? "border-brand-200/80 dark:border-brand-700/60 shadow-card-active"
           : ""
       }`}
     >
@@ -73,7 +73,7 @@ export default function ContentCard({
         <h3 className="mb-2 line-clamp-2 text-base-plus font-semibold leading-snug text-[var(--color-text-page)]">
           <Link
             href={href}
-            className="rounded-sm transition-colors duration-150 hover:text-brand-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+            className="rounded-sm transition-colors duration-150 hover:text-brand-600 dark:hover:text-brand-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
           >
             {title}
           </Link>
