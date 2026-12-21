@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
 
 
   experimental: {
+    agentUpgrade: "security",
     optimizePackageImports: process.env.NEXT_BUILD_LOW_MEM !== "1" ? ["lucide-react"] : [],
     inlineCss: process.env.NEXT_BUILD_LOW_MEM !== "1",
     // TypeScript 7 has no JS Compiler API — run project-local `tsc` instead
